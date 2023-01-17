@@ -1,1 +1,1 @@
-Welcome to the BrianNTang wiki!
+Welcome!
